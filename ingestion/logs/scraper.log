@@ -1,0 +1,45 @@
+2026-03-28 11:37:20,056 [INFO] __main__ – Discovering total pages …
+2026-03-28 11:37:22,669 [INFO] __main__ – Total pages: 209
+2026-03-28 11:37:22,754 [INFO] __main__ – === Page 1 ===  https://internshala.com/internships/page-1
+2026-03-28 11:37:25,779 [INFO] __main__ –   Found 50 internships on page 1
+2026-03-28 11:40:08,610 [INFO] __main__ – === Page 1 ===  https://internshala.com/internships/page-1
+2026-03-28 11:40:10,353 [INFO] __main__ –   Found 50 internships on page 1
+2026-03-28 11:42:22,159 [INFO] __main__ –   Page 1 complete – 50 records saved
+
+2026-03-28 11:42:22,160 [INFO] __main__ – === Page 2 ===  https://internshala.com/internships/page-2
+2026-03-28 11:42:25,446 [INFO] __main__ –   Found 40 internships on page 2
+2026-03-28 11:44:09,562 [INFO] __main__ –   Page 2 complete – 40 records saved
+
+2026-03-28 11:44:09,563 [INFO] __main__ – === Page 3 ===  https://internshala.com/internships/page-3
+2026-03-28 11:44:12,334 [INFO] __main__ –   Found 40 internships on page 3
+2026-03-28 11:45:49,716 [INFO] __main__ –   Page 3 complete – 40 records saved
+
+2026-03-28 11:45:49,717 [INFO] __main__ – === Page 4 ===  https://internshala.com/internships/page-4
+2026-03-28 11:45:51,930 [INFO] __main__ –   Found 40 internships on page 4
+2026-03-28 11:47:34,979 [INFO] __main__ –   Page 4 complete – 40 records saved
+
+2026-03-28 11:47:34,980 [INFO] __main__ – === Page 5 ===  https://internshala.com/internships/page-5
+2026-03-28 11:47:38,485 [INFO] __main__ –   Found 40 internships on page 5
+2026-03-28 11:49:25,067 [INFO] __main__ –   Page 5 complete – 40 records saved
+
+2026-03-28 11:49:25,085 [INFO] __main__ – === Page 6 ===  https://internshala.com/internships/page-6
+2026-03-28 11:49:27,039 [INFO] __main__ –   Found 40 internships on page 6
+2026-03-28 11:51:17,258 [INFO] __main__ –   Page 6 complete – 40 records saved
+
+2026-03-28 11:51:17,259 [INFO] __main__ – === Page 7 ===  https://internshala.com/internships/page-7
+2026-03-28 11:51:20,171 [INFO] __main__ –   Found 40 internships on page 7
+2026-03-28 11:53:00,713 [INFO] __main__ –   Page 7 complete – 40 records saved
+
+2026-03-28 11:53:00,714 [INFO] __main__ – === Page 8 ===  https://internshala.com/internships/page-8
+2026-03-28 11:53:03,700 [INFO] __main__ –   Found 40 internships on page 8
+2026-03-28 11:54:46,700 [INFO] __main__ –   Page 8 complete – 40 records saved
+
+2026-03-28 11:54:46,700 [INFO] __main__ – === Page 9 ===  https://internshala.com/internships/page-9
+2026-03-28 11:54:49,896 [INFO] __main__ –   Found 40 internships on page 9
+2026-03-28 11:56:26,056 [INFO] __main__ –   Page 9 complete – 40 records saved
+
+2026-03-28 11:56:26,059 [INFO] __main__ – === Page 10 ===  https://internshala.com/internships/page-10
+2026-03-28 11:56:28,951 [INFO] __main__ –   Found 40 internships on page 10
+2026-03-28 11:58:08,665 [INFO] __main__ –   Page 10 complete – 40 records saved
+
+2026-03-28 11:58:08,666 [INFO] __main__ – Scraping complete. Total records: 410
