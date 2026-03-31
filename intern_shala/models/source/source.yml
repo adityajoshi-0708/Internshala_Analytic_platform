@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: internshala
+    schema: public
+    tables:
+      - name: raw_internships

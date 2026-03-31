@@ -1,0 +1,23 @@
+intern_shala:
+  target: dev
+
+  outputs:
+    dev:   # 💻 LOCAL
+      type: postgres
+      host: localhost   
+      user: airflow
+      password: airflow
+      port: 5432
+      dbname: internshala
+      schema: public
+      threads: 1
+
+    docker:   # 🐳 CONTAINER
+      type: postgres
+      host: postgres
+      user: airflow
+      password: airflow
+      port: 5432
+      dbname: internshala
+      schema: public
+      threads: 1
